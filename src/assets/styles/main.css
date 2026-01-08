@@ -1,0 +1,17 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: #fffaf0;
+}
+
+h1, h2 {
+  color: #1d1d1d;
+}
+
+.btn-primary {
+  background: #ffb703;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 20px;
+  cursor: pointer;
+}
